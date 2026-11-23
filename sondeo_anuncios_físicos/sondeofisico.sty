@@ -19,6 +19,9 @@
 \RequirePackage{ragged2e}
 \RequirePackage{xfp}
 \RequirePackage{fancyhdr}
+\RequirePackage{graphicx}
+\RequirePackage{caption}
+\captionsetup{font=footnotesize,labelfont=bf,justification=centering,singlelinecheck=false,skip=3pt}
 
 \definecolor{encabezado}{HTML}{DCE3EE}
 \definecolor{edoVigente}{HTML}{E5F4E4}
@@ -80,6 +83,8 @@
 \newcommand{\PintaMuro}{Pinta en muro}
 \newcommand{\Lona}{Lona}
 \newcommand{\VolantePoste}{Volante en poste / tablón}
+\newcommand{\Letrero}{Letrero rígido (madera / lámina)}
+\newcommand{\CartelManuscrito}{Cartel manuscrito}
 
 \newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
 \newcommand{\sf@encabezado}{%
@@ -90,7 +95,7 @@
 \newenvironment{registroanuncios}{%
   \Seccion{Registro de anuncios físicos}
   \footnotesize
-  \begin{longtable}{|L{1.2cm}|L{5.2cm}|L{3.0cm}|L{3.5cm}|L{7.2cm}|L{4.2cm}|}
+  \begin{longtable}{|L{1.2cm}|L{4.8cm}|L{3.0cm}|L{3.3cm}|L{6.4cm}|L{4.2cm}|}
     \hline
     \sf@encabezado
     \endfirsthead
@@ -127,6 +132,35 @@
   \end{tabular}\par}
   \vspace{2pt}{\footnotesize\color{gris}Los conteos se generan automáticamente a partir de la columna Estado.\par}
   \end{minipage}\par}
+% ---------------------------------------------------------------------
+%  Evidencia fotográfica
+%  Cada fotografía ocupa como máximo 0.31 del ancho y 0.36 del alto del
+%  área de texto (menos de un tercio de la hoja); tres por fila y dos
+%  filas por página.
+% ---------------------------------------------------------------------
+\newcommand{\AltoFoto}{0.36\textheight}
+\newcommand{\AnchoFoto}{0.31\linewidth}
+
+% Abre una sección de evidencia en una página nueva
+\newenvironment{evidenciafotografica}[1][Evidencia fotográfica]{%
+  \clearpage
+  \Seccion{#1}
+  \par\centering\setlength{\lineskip}{14pt}}
+  {\par\raggedright}
+
+% \fotoevidencia{archivo}{AF-xxx}{descripción breve}
+%   Genera la etiqueta fig:<archivo> para citarla con \ref en la tabla.
+\newcommand{\fotoevidencia}[3]{%
+  \begin{minipage}[t]{\AnchoFoto}%
+    \centering
+    \parbox[c][\AltoFoto][c]{\linewidth}{\centering
+      \includegraphics[width=\linewidth,height=\AltoFoto,keepaspectratio]{#1}}%
+    \captionof{figure}{\textbf{#2}: #3\newline{\color{gris}\scriptsize Archivo: \detokenize{#1}}}%
+    \label{fig:#1}%
+  \end{minipage}\hspace{0.02\linewidth}\ignorespaces}
+
+% Referencia corta para la columna Evidencia de la tabla
+\newcommand{\verfoto}[1]{Fig.~\ref{fig:#1} (\detokenize{#1})}
 \makeatother
 
 \endinput

@@ -1,0 +1,59 @@
+% =====================================================================
+%  REGISTRO DE ANUNCIOS FÍSICOS ENCONTRADOS
+%  Plantilla para el sondeo exploratorio
+%  Compilar con pdfLaTeX
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage{sondeofisico}
+
+\TituloProyecto{Efecto de plataforma web en tiempo de búsqueda y confianza para viviendas en arrendamiento: caso de estudiantes de la UNSIS}
+\Investigadoras{Mayra Castellanos Pacheco; Elisa Sánchez Martínez}
+\FechaSondeo{[Fecha o periodo del recorrido]}
+\AreaRecorrido{[Calles, colonia, ruta o puntos cercanos a la UNSIS]}
+\Responsables{[Nombre de quien realizó el registro]}
+
+\begin{document}
+
+\EncabezadoSondeo
+\DatosSondeo
+
+% Instrucciones para llenar la tabla:
+% 1. Ubicación: describa calle, número aproximado, colonia, referencia y/o punto de geolocalización.
+% 2. Estado: use uno de los tres comandos VigenteLegible, Deteriorado o ParcialmenteCubierto.
+% 3. Formato: use CartelImpreso, PintaMuro, Lona o VolantePoste.
+% 4. Información visible: transcriba textos, teléfono, precio, dirección, redes y fecha si pueden leerse.
+% 5. Evidencia: indique nombre del archivo fotográfico, URL local o referencia de la fotografía/nota de campo.
+
+\begin{registroanuncios}
+\anuncio{AF-001}
+  {[Universidad, Ciudad Universitaria, frente a la entrada principal de la UNSIS]}
+  {\Deteriorado}
+  {\VolantePoste}
+  {[Contenido parcialmente legible: teléfono, servicios que ofrece y dirección]}
+  {[Fotografía IMG_4838; fecha y hora]}
+
+\anuncio{AF-002}
+  {[Calle, colonia y referencia]}
+  {\Deteriorado}
+  {\PintaMuro}
+  {[Contenido parcialmente legible]}
+  {[Fotografía AF-002.jpg; detalle y vista general]}
+
+\anuncio{AF-003}
+  {[Calle, colonia y referencia]}
+  {\ParcialmenteCubierto}
+  {\Lona}
+  {[Solo la información que puede observarse con claridad]}
+  {[Fotografía AF-003-a.jpg y AF-003-b.jpg]}
+
+\anuncio{AF-004}
+  {[Calle, colonia y referencia]}
+  {\VigenteLegible}
+  {\VolantePoste}
+  {[Información visible completa o parcialmente; indicar las partes ilegibles]}
+  {[Fotografía AF-004.jpg; ubicación georreferenciada]}
+\end{registroanuncios}
+
+\ResumenSondeo
+
+\end{document}

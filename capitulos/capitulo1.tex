@@ -58,9 +58,9 @@ En consecuencia, no se identificó una solución que integre la oferta de cuarto
 \section{Planteamiento del problema}
 \label{sec:planteamiento}
 
-Miahuatlán de Porfirio Díaz, Oaxaca, se ha consolidado progresivamente como un importante centro comercial y académico de la región, lo que ha propiciado la llegada de personas provenientes de distintas localidades. Entre este sector de la población destacan los estudiantes de la \nuevo{UNSIS}, cuya matrícula \nuevo{en el ciclo escolar 2026--2027 es de 2294 estudiantes \parencite{UNSIS2026ServiciosEscolares},}
-% CIFRAS FICTICIAS (ciclo, matrícula y porcentaje): sustituir por los datos reales cuando Servicios Escolares los entregue.
-de los cuales \nuevo{el 68\,\% (alrededor de 1560 estudiantes) proviene de otras localidades \parencite{UNSIS2026ServiciosEscolares}}\footnote{\label{nota:cifras-ficticias}\nuevo{Cifras ficticias, empleadas de forma provisional. La matrícula y la proporción de estudiantes foráneos se solicitaron al Departamento de Servicios Escolares de la UNSIS y se sustituirán por los datos reales en cuanto esa instancia los proporcione.}} \nuevo{y}
+Miahuatlán de Porfirio Díaz, Oaxaca, se ha consolidado progresivamente como un importante centro comercial y académico de la región, lo que ha propiciado la llegada de personas provenientes de distintas localidades. Entre este sector de la población destacan los estudiantes de la \nuevo{UNSIS}, cuya matrícula \nuevo{en el ciclo escolar 2026--2027 es de 3231 estudiantes \parencite{UNSIS2026ServiciosEscolares},}
+% CIFRAS ACTUALIZADAS (ciclo, matrícula y porcentaje)
+de los cuales \nuevo{el 85\,\% (alrededor de 2746 estudiantes) proviene de otras localidades \parencite{UNSIS2026ServiciosEscolares}}
 requiere trasladarse temporalmente a Miahuatlán para continuar con su formación académica. Esta situación genera una demanda constante de viviendas en renta entre quienes no cuentan con un lugar de residencia permanente en la localidad.
 
 Actualmente, la difusión de la oferta de viviendas en renta se realiza principalmente mediante grupos de redes sociales, como Facebook, así como a través de anuncios físicos colocados en postes y espacios cercanos a las instalaciones de la universidad.
@@ -94,7 +94,7 @@ En este contexto, se identifica la necesidad de contar con una solución tecnol�
 
 El presente proyecto se justifica en cuatro \nuevo{dimensiones (social, tecnológica, económica y metodológica) y se complementa con el análisis de su viabilidad y continuidad.}
 
-\textbf{Social.} Los beneficiarios directos son los estudiantes no residentes de la UNSIS, \nuevo{que representan el 68\,\% de una matrícula de 2294 estudiantes \parencite{UNSIS2026ServiciosEscolares}}\footnote{\nuevo{Cifras ficticias y provisionales; véase la nota~\ref{nota:cifras-ficticias} de la Sección~\ref{sec:planteamiento}.}}. Para esta población, la búsqueda de vivienda depende hoy de publicaciones dispersas en redes sociales y de anuncios físicos que no permiten verificar la existencia del inmueble ni la identidad del arrendador. Una plataforma que concentre la oferta y que incorpore mecanismos de verificación \nuevo{puede contribuir} a reducir la exposición a ofertas engañosas o inexistentes y a que los estudiantes elijan su alojamiento con información suficiente sobre su ubicación, servicios y condiciones, lo que favorece su adaptación al municipio durante su formación académica.
+\textbf{Social.} Los beneficiarios directos son los estudiantes no residentes de la UNSIS, \nuevo{que representan el 85\,\% de una matrícula de 3231 estudiantes \parencite{UNSIS2026ServiciosEscolares}}. Para esta población, la búsqueda de vivienda depende hoy de publicaciones dispersas en redes sociales y de anuncios físicos que no permiten verificar la existencia del inmueble ni la identidad del arrendador. Una plataforma que concentre la oferta y que incorpore mecanismos de verificación \nuevo{puede contribuir} a reducir la exposición a ofertas engañosas o inexistentes y a que los estudiantes elijan su alojamiento con información suficiente sobre su ubicación, servicios y condiciones, lo que favorece su adaptación al municipio durante su formación académica.
 
 \textbf{Tecnológica.} Los sistemas web reportados en la literatura para la renta de vivienda estudiantil \parencite{MejiaAvecias2023} \nuevo{muestran que es técnicamente posible} centralizar esta información, pero no integran componentes geográficos ni reportan una evaluación con usuarios finales. El proyecto aporta una plataforma que vincula cada inmueble con la delimitación oficial de colonias y la cobertura de servicios del Plan de Ordenamiento Territorial \parencite{SEINFRA2024}, así como con su distancia a la UNSIS, lo que permite filtrar y comparar opciones con criterios que \nuevo{no se encontraron en los medios de difusión locales revisados}.
 
@@ -267,13 +267,13 @@ La usabilidad no forma parte de la hipótesis, puesto que no es una de las varia
 \toprule
 \textbf{\nuevo{Pregunta específica}} & \leavevmode\textbf{\nuevo{Objetivo específico}} & \leavevmode\textbf{\nuevo{Hipótesis o criterio de logro}} & \leavevmode\textbf{\nuevo{Técnica y evidencia}} \\
 \midrule
-\nuevo{¿Qué necesidades, criterios y riesgos reportan estudiantes y arrendadores?} & \nuevo{1. Identificar necesidades, criterios de búsqueda y riesgos} & \nuevo{Lista priorizada de requisitos} & \nuevo{Encuesta a [\textit{n}] estudiantes; entrevistas a [\textit{n}] arrendadores} \\
+\nuevo{¿Qué necesidades, criterios y riesgos reportan estudiantes y arrendadores?} & \nuevo{1. Identificar necesidades, criterios de búsqueda y riesgos} & \nuevo{Lista priorizada de requisitos} & \nuevo{Encuesta a 20 estudiantes; entrevistas a 10 arrendadores} \\
 \addlinespace
 \nuevo{¿Qué mecanismos de verificación son viables?} & \nuevo{2. Diseñar arquitectura, modelo de datos y verificación} & \nuevo{Especificación del mecanismo aceptada por ambas partes} & \nuevo{Revisión de literatura; prototipos; validación con usuarios} \\
 \addlinespace
 \nuevo{¿El prototipo cumple los requisitos?} & \nuevo{3. Implementar el prototipo con registro, verificación, búsqueda y mapa} & \nuevo{Requisitos funcionales verificados} & \nuevo{Pruebas funcionales} \\
 \addlinespace
-\nuevo{¿Con qué ofertas se evalúa?} & \nuevo{4. Construir el conjunto de ofertas reales verificadas} & \nuevo{[\textit{n}] ofertas autorizadas, geolocalizadas y verificadas} & \nuevo{Recopilación en campo; consentimiento de arrendadores} \\
+\nuevo{¿Con qué ofertas se evalúa?} & \nuevo{4. Construir el conjunto de ofertas reales verificadas} & \nuevo{20 ofertas autorizadas, geolocalizadas y verificadas} & \nuevo{Recopilación en campo; consentimiento de arrendadores} \\
 \addlinespace
 \nuevo{¿La plataforma reduce el tiempo y aumenta la confianza?} & \nuevo{5. Comparar tiempo, exactitud y confianza entre medios} & \nuevo{$H_1$: menor tiempo y mayor confianza con la plataforma} & \nuevo{Experimento intrasujetos con al menos 40 participantes; $t$ pareada (Wilcoxon como robustez); intersección-unión, $\alpha = 0.05$} \\
 \addlinespace
